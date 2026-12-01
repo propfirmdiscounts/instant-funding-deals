@@ -1,5 +1,25 @@
 [
   {
+    "deal_id": 13533,
+    "title": "45% Off Pro Singles, Bundles Save Up to 60%",
+    "offer_type": "coupon",
+    "discount_value": "45%",
+    "scope": [
+      "Instant Funding Pro Accounts (Single Accounts Via The Code; Bundles Of 5 Same-Size Accounts)"
+    ],
+    "date_published": "2026-11-30",
+    "date_exp": "2026-12-01",
+    "event": "Cyber Monday",
+    "last_verified": "2026-11-30",
+    "post_url": "https://propfirmdiscount.com/deals/instant-funding/instant-funding-cyber-monday-45-off-pro-bundles-up-to-60-off/",
+    "prop_firm": "Instant Funding",
+    "prop_firm_slug": "instant-funding",
+    "standing_code": "PFD",
+    "standing_discount": "20%",
+    "activation_link": "https://propfirmdiscount.com/go/instantfunding",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/instant-funding/"
+  },
+  {
     "deal_id": 13452,
     "title": "35% Off Three Programs This Week",
     "offer_type": "coupon",

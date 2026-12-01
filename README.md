@@ -1,6 +1,6 @@
 # Instant Funding Discount Code, Deals History & Dataset
 
-As of November 2026, the verified Instant Funding discount code is PFD — 20% OFF, which can be applied on the checkout page anytime. The newest is "35% Off Three Programs This Week".
+As of December 2026, the verified Instant Funding discount code is PFD — 20% OFF, which can be applied on the checkout page anytime. The newest is "45% Off Pro Singles, Bundles Save Up to 60%".
 
 > Instant Funding redefined prop trading by offering traders direct access to funded accounts through its signature Instant Funding model without profit targets, time limits, or daily drawdowns.
 > By skipping challenges and evaluations, traders can start trading right away and keep up to 90% of their profits, with accounts scaling to $3.82M. This way, they can fully focus on developing their skills and reaching new heights.
@@ -10,23 +10,23 @@ As of November 2026, the verified Instant Funding discount code is PFD — 20% O
 - Code: PFD
 - Discount: 20% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
 - Valid: Standing code — no published expiry date
-- Last deal published: 2026-11-23
-- Trustpilot: [2.8/5 (4393 reviews)](https://www.trustpilot.com/review/instantfunding.com)
+- Last deal published: 2026-11-30
+- Trustpilot: [2.8/5 (4394 reviews)](https://www.trustpilot.com/review/instantfunding.com)
 - GitHub repository: [Instant Funding Discount Code & Deals History Repository](https://github.com/propfirmdiscounts/instant-funding-deals)
 - Activate: [Activate Instant Funding Discount Code](https://propfirmdiscount.com/go/instantfunding)
 - Firm page: [Instant Funding Page on PropFirmDiscount](https://propfirmdiscount.com/prop-firm/instant-funding/)
 - Full dataset: [All Prop Firm Discount Codes Dataset](https://github.com/propfirmdiscounts/prop-firm-discount-codes)
 - Code record: [Instant Funding API Record](https://propfirmdiscount.com/api/prop-firm-codes/)
 
-## Latest Instant Funding deal: 35% Off Three Programs This Week
+## Latest Instant Funding deal: 45% Off Pro Singles, Bundles Save Up to 60%
 
-- Published: 2026-11-23
-- Offer ends: Limited time
-- Offer: 35% off
-- Event: Black Friday
-- Scope: If Micro Pro, If Micro Lite, One-Phase Pro
+- Published: 2026-11-30
+- Offer ends: 2026-12-01
+- Offer: 45% off
+- Event: Cyber Monday
+- Scope: Instant Funding Pro Accounts (Single Accounts Via The Code; Bundles Of 5 Same-Size Accounts)
 - Code: this deal carries its own limited-time campaign code, shown on the deal page below
-- Deal page: [Instant Funding Deal Page](https://propfirmdiscount.com/deals/instant-funding/instant-funding-black-friday-35-off-three-programs/)
+- Deal page: [Instant Funding Deal Page](https://propfirmdiscount.com/deals/instant-funding/instant-funding-cyber-monday-45-off-pro-bundles-up-to-60-off/)
 
 ## Instant Funding Discount Code & Deals History FAQ
 
@@ -40,18 +40,19 @@ No. It is a standing code — there is no start date and no end date. Promotiona
 
 **How much is the current Instant Funding deal?**
 
-**35% Off Three Programs This Week** — published 2026-11-23. Offer ends: Limited time. The offer is 35% off.
+**45% Off Pro Singles, Bundles Save Up to 60%** — published 2026-11-30. Offer ends: 2026-12-01. The offer is 45% off.
 
 ---
 
 ## Instant Funding Deals History
 
-Total deals tracked: **40**
+Total deals tracked: **41**
 
-### 2026 (34 deals)
+### 2026 (35 deals)
 
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
+| 2026-11-30 | Instant Funding: 45% Off Pro Singles, Bundles Save Up to 60% | 45% off | 2026-12-01 | Cyber Monday | [View Deal](https://propfirmdiscount.com/deals/instant-funding/instant-funding-cyber-monday-45-off-pro-bundles-up-to-60-off/) |
 | 2026-11-23 | Instant Funding: 35% Off Three Programs This Week | 35% off | Limited time | Black Friday | [View Deal](https://propfirmdiscount.com/deals/instant-funding/instant-funding-black-friday-35-off-three-programs/) |
 | 2026-11-23 | Instant Funding: 45% Off on Pro and Lite | 45% off | Limited time | Black Friday | [View Deal](https://propfirmdiscount.com/deals/instant-funding/instant-funding-45-off-pro-and-lite/) |
 | 2026-11-21 | Instant Funding: 40% Off Pro and Lite | 40% off | Limited time | Black Friday | [View Deal](https://propfirmdiscount.com/deals/instant-funding/instant-funding-black-friday-40-off-pro-lite/) |
