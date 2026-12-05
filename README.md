@@ -22,7 +22,7 @@ As of December 2026, the verified Instant Funding discount code is PFD — 20% O
 
 - Published: 2026-12-04
 - Offer ends: 2026-12-05 04:00
-- Offer: 3+1
+- Offer: Buy 3 Get 1
 - Event: Flash Sale
 - Scope: If Pro Account Bundles Of Three
 - Code: this deal carries its own limited-time campaign code, shown on the deal page below
@@ -40,7 +40,7 @@ No. It is a standing code — there is no start date and no end date. Promotiona
 
 **How much is the current Instant Funding deal?**
 
-**Buy 3 IF Pro Accounts, Get A Fourth Free** — published 2026-12-04. Offer ends: 2026-12-05 04:00. The offer is 3+1.
+**Buy 3 IF Pro Accounts, Get A Fourth Free** — published 2026-12-04. Offer ends: 2026-12-05 04:00. The offer is Buy 3 Get 1.
 
 ---
 
@@ -52,7 +52,7 @@ Total deals tracked: **43**
 
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
-| 2026-12-04 | Instant Funding: Buy 3 IF Pro Accounts, Get A Fourth Free | 3+1 | 2026-12-05 04:00 | Flash Sale | [View Deal](https://propfirmdiscount.com/deals/instant-funding/instant-funding-buy-3-if-pro-get-4th-free/) |
+| 2026-12-04 | Instant Funding: Buy 3 IF Pro Accounts, Get A Fourth Free | Buy 3 Get 1 | 2026-12-05 04:00 | Flash Sale | [View Deal](https://propfirmdiscount.com/deals/instant-funding/instant-funding-buy-3-if-pro-get-4th-free/) |
 | 2026-12-02 | Instant Funding: 30% Off Accounts With Free 90% Split Add-On | 30% off | Limited time | — | [View Deal](https://propfirmdiscount.com/deals/instant-funding/instant-funding-30-off-free-90-profit-split-add-on/) |
 | 2026-11-30 | Instant Funding: 45% Off Pro Singles, Bundles Save Up to 60% | 45% off | 2026-12-01 (ended) | Cyber Monday | [View Deal](https://propfirmdiscount.com/deals/instant-funding/instant-funding-cyber-monday-45-off-pro-bundles-up-to-60-off/) |
 | 2026-11-23 | Instant Funding: 35% Off Three Programs This Week | 35% off | Limited time | Black Friday | [View Deal](https://propfirmdiscount.com/deals/instant-funding/instant-funding-black-friday-35-off-three-programs/) |
