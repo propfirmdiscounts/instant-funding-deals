@@ -59,7 +59,7 @@ Total deals tracked: **44**
 | 2026-11-23 | Instant Funding: 35% Off Three Programs This Week | 35% off | Limited time | Black Friday | [View Deal](https://propfirmdiscount.com/deals/instant-funding/instant-funding-black-friday-35-off-three-programs/) |
 | 2026-11-23 | Instant Funding: 45% Off on Pro and Lite | 45% off | Limited time | Black Friday | [View Deal](https://propfirmdiscount.com/deals/instant-funding/instant-funding-45-off-pro-and-lite/) |
 | 2026-11-21 | Instant Funding: 40% Off Pro and Lite | 40% off | Limited time | Black Friday | [View Deal](https://propfirmdiscount.com/deals/instant-funding/instant-funding-black-friday-40-off-pro-lite/) |
-| 2026-11-20 | Instant Funding: 35% Off IF Micro Pro | 35% off | Limited time | Black Friday | [View Deal](https://propfirmdiscount.com/deals/instant-funding/instant-funding-black-friday-35-off-if-micro-pro/) |
+| 2026-11-20 | Instant Funding: 35% Off IF Micro Pro | 35% off | Ended | Black Friday | [View Deal](https://propfirmdiscount.com/deals/instant-funding/instant-funding-black-friday-35-off-if-micro-pro/) |
 | 2026-11-04 | Instant Funding: 40% Off All Lite Accounts - Ends 9 November | 40% off | 2026-11-09 18:59 (ended) | Diwali | [View Deal](https://propfirmdiscount.com/deals/instant-funding/instant-funding-40-off-all-lite-accounts/) |
 | 2026-11-02 | Instant Funding: 30% off everything plus add-ons in November | 30% off | 2026-11-03 (ended) | Halloween | [View Deal](https://propfirmdiscount.com/deals/instant-funding/instant-funding-30-off-everything-add-ons-november/) |
 | 2026-11-02 | Instant Funding: 40% off IF Pro and IF Lite in November | 40% off | 2026-11-03 (ended) | Halloween | [View Deal](https://propfirmdiscount.com/deals/instant-funding/instant-funding-40-off-if-pro-lite-november/) |
