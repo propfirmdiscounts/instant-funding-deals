@@ -21,7 +21,7 @@ As of December 2026, the verified Instant Funding discount code is PFD — 20% O
 ## Latest Instant Funding deal: 45% Off Lite Accounts in the Festive Ticket
 
 - Published: 2026-12-06
-- Offer ends: 2026-12-07 04:00
+- Offer ends: 2026-12-07 04:00 (ended)
 - Offer: 45% off
 - Event: Flash Sale
 - Scope: Instant Funding Lite
@@ -40,7 +40,7 @@ No. It is a standing code — there is no start date and no end date. Promotiona
 
 **How much is the current Instant Funding deal?**
 
-**45% Off Lite Accounts in the Festive Ticket** — published 2026-12-06. Offer ends: 2026-12-07 04:00. The offer is 45% off.
+**45% Off Lite Accounts in the Festive Ticket** — published 2026-12-06. Offer ends: 2026-12-07 04:00 (ended). The offer is 45% off.
 
 ---
 
@@ -52,7 +52,7 @@ Total deals tracked: **45**
 
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
-| 2026-12-06 | Instant Funding: 45% Off Lite Accounts in the Festive Ticket | 45% off | 2026-12-07 04:00 | Flash Sale | [View Deal](https://propfirmdiscount.com/deals/instant-funding/instant-funding-45-off-lite-festive-ticket/) |
+| 2026-12-06 | Instant Funding: 45% Off Lite Accounts in the Festive Ticket | 45% off | 2026-12-07 04:00 (ended) | Flash Sale | [View Deal](https://propfirmdiscount.com/deals/instant-funding/instant-funding-45-off-lite-festive-ticket/) |
 | 2026-12-05 | Instant Funding: 45% Off Pro Accounts In The Daily Festive Ticket | 45% off | 2026-12-06 04:00 (ended) | Flash Sale | [View Deal](https://propfirmdiscount.com/deals/instant-funding/instant-funding-45-off-pro-festive-ticket/) |
 | 2026-12-04 | Instant Funding: Buy 3 IF Pro Accounts, Get A Fourth Free | Buy 3 Get 1 | 2026-12-05 04:00 (ended) | Flash Sale | [View Deal](https://propfirmdiscount.com/deals/instant-funding/instant-funding-buy-3-if-pro-get-4th-free/) |
 | 2026-12-02 | Instant Funding: 30% Off Accounts With Free 90% Split Add-On | 30% off | Limited time | — | [View Deal](https://propfirmdiscount.com/deals/instant-funding/instant-funding-30-off-free-90-profit-split-add-on/) |
