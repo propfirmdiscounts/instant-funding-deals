@@ -21,7 +21,7 @@ As of December 2026, the verified Instant Funding discount code is PFD — 20% O
 ## Latest Instant Funding deal: One-Phase Lite At 40% Off
 
 - Published: 2026-12-10
-- Offer ends: 2026-12-11 04:00
+- Offer ends: 2026-12-11 04:00 (ended)
 - Offer: 40% off
 - Event: Flash Sale
 - Scope: One-Phase Lite Single-Phase Challenge Accounts
@@ -40,7 +40,7 @@ No. It is a standing code — there is no start date and no end date. Promotiona
 
 **How much is the current Instant Funding deal?**
 
-**One-Phase Lite At 40% Off** — published 2026-12-10. Offer ends: 2026-12-11 04:00. The offer is 40% off.
+**One-Phase Lite At 40% Off** — published 2026-12-10. Offer ends: 2026-12-11 04:00 (ended). The offer is 40% off.
 
 ---
 
@@ -52,7 +52,7 @@ Total deals tracked: **47**
 
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
-| 2026-12-10 | Instant Funding: One-Phase Lite At 40% Off | 40% off | 2026-12-11 04:00 | Flash Sale | [View Deal](https://propfirmdiscount.com/deals/instant-funding/instant-funding-40-off-one-phase-lite-festive-offer/) |
+| 2026-12-10 | Instant Funding: One-Phase Lite At 40% Off | 40% off | 2026-12-11 04:00 (ended) | Flash Sale | [View Deal](https://propfirmdiscount.com/deals/instant-funding/instant-funding-40-off-one-phase-lite-festive-offer/) |
 | 2026-12-09 | Instant Funding: Instant Funding 35% Off Micro Pro | 35% off | 2026-12-10 04:00 (ended) | Flash Sale | [View Deal](https://propfirmdiscount.com/deals/instant-funding/instant-funding-35-off-if-micro-pro-festive-ticket/) |
 | 2026-12-06 | Instant Funding: 45% Off Lite Accounts in the Festive Ticket | 45% off | 2026-12-07 04:00 (ended) | Flash Sale | [View Deal](https://propfirmdiscount.com/deals/instant-funding/instant-funding-45-off-lite-festive-ticket/) |
 | 2026-12-05 | Instant Funding: 45% Off Pro Accounts In The Daily Festive Ticket | 45% off | 2026-12-06 04:00 (ended) | Flash Sale | [View Deal](https://propfirmdiscount.com/deals/instant-funding/instant-funding-45-off-pro-festive-ticket/) |
