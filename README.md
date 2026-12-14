@@ -10,7 +10,7 @@ As of December 2026, the verified Instant Funding discount code is PFD — 20% O
 - Code: PFD
 - Discount: 20% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
 - Valid: Standing code — no published expiry date
-- Last deal published: 2026-12-12
+- Last deal published: 2026-12-14
 - Trustpilot: [2.8/5 (4397 reviews)](https://www.trustpilot.com/review/instantfunding.com)
 - GitHub repository: [Instant Funding Discount Code & Deals History Repository](https://github.com/propfirmdiscounts/instant-funding-deals)
 - Activate: [Activate Instant Funding Discount Code](https://propfirmdiscount.com/go/instantfunding)
@@ -21,7 +21,7 @@ As of December 2026, the verified Instant Funding discount code is PFD — 20% O
 ## Latest Instant Funding deal: Festive Offer No. 10
 
 - Published: 2026-12-12
-- Offer ends: 2026-12-13
+- Offer ends: 2026-12-13 (ended)
 - Offer: 35% off
 - Event: Christmas
 - Scope: One-Phase Pro Accounts
@@ -40,7 +40,7 @@ No. It is a standing code — there is no start date and no end date. Promotiona
 
 **How much is the current Instant Funding deal?**
 
-**Festive Offer No. 10** — published 2026-12-12. Offer ends: 2026-12-13. The offer is 35% off.
+**Festive Offer No. 10** — published 2026-12-12. Offer ends: 2026-12-13 (ended). The offer is 35% off.
 
 ---
 
@@ -52,7 +52,7 @@ Total deals tracked: **49**
 
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
-| 2026-12-12 | Instant Funding: Festive Offer No. 10 | 35% off | 2026-12-13 | Christmas | [View Deal](https://propfirmdiscount.com/deals/instant-funding/instant-funding-35-off-one-phase-pro-festive/) |
+| 2026-12-12 | Instant Funding: Festive Offer No. 10 | 35% off | 2026-12-13 (ended) | Christmas | [View Deal](https://propfirmdiscount.com/deals/instant-funding/instant-funding-35-off-one-phase-pro-festive/) |
 | 2026-12-11 | Instant Funding: Festive Offer 09: Split Add-On Free | 30% off | 2026-12-12 04:00 (ended) | Christmas | [View Deal](https://propfirmdiscount.com/deals/instant-funding/instant-funding-30-off-free-90-profit-split-add-on-festive/) |
 | 2026-12-10 | Instant Funding: One-Phase Lite At 40% Off | 40% off | 2026-12-11 04:00 (ended) | Flash Sale | [View Deal](https://propfirmdiscount.com/deals/instant-funding/instant-funding-40-off-one-phase-lite-festive-offer/) |
 | 2026-12-09 | Instant Funding: Instant Funding 35% Off Micro Pro | 35% off | 2026-12-10 04:00 (ended) | Flash Sale | [View Deal](https://propfirmdiscount.com/deals/instant-funding/instant-funding-35-off-if-micro-pro-festive-ticket/) |
