@@ -1,6 +1,6 @@
 # Instant Funding Discount Code, Deals History & Dataset
 
-As of December 2026, the verified Instant Funding discount code is PFD — 20% OFF, which can be applied on the checkout page anytime. The newest is "Festive Offer No. 10".
+As of December 2026, the verified Instant Funding discount code is PFD — 20% OFF, which can be applied on the checkout page anytime. The newest is "Double PlusPoints, Festive Offer No. 12".
 
 > Instant Funding redefined prop trading by offering traders direct access to funded accounts through its signature Instant Funding model without profit targets, time limits, or daily drawdowns.
 > By skipping challenges and evaluations, traders can start trading right away and keep up to 90% of their profits, with accounts scaling to $3.82M. This way, they can fully focus on developing their skills and reaching new heights.
@@ -11,22 +11,22 @@ As of December 2026, the verified Instant Funding discount code is PFD — 20% O
 - Discount: 20% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
 - Valid: Standing code — no published expiry date
 - Last deal published: 2026-12-14
-- Trustpilot: [2.8/5 (4397 reviews)](https://www.trustpilot.com/review/instantfunding.com)
+- Trustpilot: [2.8/5 (4398 reviews)](https://www.trustpilot.com/review/instantfunding.com)
 - GitHub repository: [Instant Funding Discount Code & Deals History Repository](https://github.com/propfirmdiscounts/instant-funding-deals)
 - Activate: [Activate Instant Funding Discount Code](https://propfirmdiscount.com/go/instantfunding)
 - Firm page: [Instant Funding Page on PropFirmDiscount](https://propfirmdiscount.com/prop-firm/instant-funding/)
 - Full dataset: [All Prop Firm Discount Codes Dataset](https://github.com/propfirmdiscounts/prop-firm-discount-codes)
 - Code record: [Instant Funding API Record](https://propfirmdiscount.com/api/prop-firm-codes/)
 
-## Latest Instant Funding deal: Festive Offer No. 10
+## Latest Instant Funding deal: Double PlusPoints, Festive Offer No. 12
 
-- Published: 2026-12-12
-- Offer ends: 2026-12-13 (ended)
-- Offer: 35% off
+- Published: 2026-12-14
+- Offer ends: 2026-12-15 04:00 (ended)
+- Offer: N/A
 - Event: Christmas
-- Scope: One-Phase Pro Accounts
+- Scope: All Orders
 - Code: this deal carries its own limited-time campaign code, shown on the deal page below
-- Deal page: [Instant Funding Deal Page](https://propfirmdiscount.com/deals/instant-funding/instant-funding-35-off-one-phase-pro-festive/)
+- Deal page: [Instant Funding Deal Page](https://propfirmdiscount.com/deals/instant-funding/instant-funding-festive-double-pluspoints-every-order/)
 
 ## Instant Funding Discount Code & Deals History FAQ
 
@@ -40,18 +40,19 @@ No. It is a standing code — there is no start date and no end date. Promotiona
 
 **How much is the current Instant Funding deal?**
 
-**Festive Offer No. 10** — published 2026-12-12. Offer ends: 2026-12-13 (ended). The offer is 35% off.
+**Double PlusPoints, Festive Offer No. 12** — published 2026-12-14. Offer ends: 2026-12-15 04:00 (ended). The offer is N/A.
 
 ---
 
 ## Instant Funding Deals History
 
-Total deals tracked: **49**
+Total deals tracked: **50**
 
-### 2026 (43 deals)
+### 2026 (44 deals)
 
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
+| 2026-12-14 | Instant Funding: Double PlusPoints, Festive Offer No. 12 | N/A | 2026-12-15 04:00 (ended) | Christmas | [View Deal](https://propfirmdiscount.com/deals/instant-funding/instant-funding-festive-double-pluspoints-every-order/) |
 | 2026-12-12 | Instant Funding: Festive Offer No. 10 | 35% off | 2026-12-13 (ended) | Christmas | [View Deal](https://propfirmdiscount.com/deals/instant-funding/instant-funding-35-off-one-phase-pro-festive/) |
 | 2026-12-11 | Instant Funding: Festive Offer 09: Split Add-On Free | 30% off | 2026-12-12 04:00 (ended) | Christmas | [View Deal](https://propfirmdiscount.com/deals/instant-funding/instant-funding-30-off-free-90-profit-split-add-on-festive/) |
 | 2026-12-10 | Instant Funding: One-Phase Lite At 40% Off | 40% off | 2026-12-11 04:00 (ended) | Flash Sale | [View Deal](https://propfirmdiscount.com/deals/instant-funding/instant-funding-40-off-one-phase-lite-festive-offer/) |
@@ -59,7 +60,7 @@ Total deals tracked: **49**
 | 2026-12-06 | Instant Funding: 45% Off Lite Accounts in the Festive Ticket | 45% off | 2026-12-07 04:00 (ended) | Flash Sale | [View Deal](https://propfirmdiscount.com/deals/instant-funding/instant-funding-45-off-lite-festive-ticket/) |
 | 2026-12-05 | Instant Funding: 45% Off Pro Accounts In The Daily Festive Ticket | 45% off | 2026-12-06 04:00 (ended) | Flash Sale | [View Deal](https://propfirmdiscount.com/deals/instant-funding/instant-funding-45-off-pro-festive-ticket/) |
 | 2026-12-04 | Instant Funding: Buy 3 IF Pro Accounts, Get A Fourth Free | Buy 3 Get 1 | 2026-12-05 04:00 (ended) | Flash Sale | [View Deal](https://propfirmdiscount.com/deals/instant-funding/instant-funding-buy-3-if-pro-get-4th-free/) |
-| 2026-12-02 | Instant Funding: 30% Off Accounts With Free 90% Split Add-On | 30% off | Limited time | — | [View Deal](https://propfirmdiscount.com/deals/instant-funding/instant-funding-30-off-free-90-profit-split-add-on/) |
+| 2026-12-02 | Instant Funding: 30% Off Accounts With Free 90% Split Add-On | 30% off | Ended | — | [View Deal](https://propfirmdiscount.com/deals/instant-funding/instant-funding-30-off-free-90-profit-split-add-on/) |
 | 2026-11-30 | Instant Funding: 45% Off Pro Singles, Bundles Save Up to 60% | 45% off | 2026-12-01 (ended) | Cyber Monday | [View Deal](https://propfirmdiscount.com/deals/instant-funding/instant-funding-cyber-monday-45-off-pro-bundles-up-to-60-off/) |
 | 2026-11-23 | Instant Funding: 35% Off Three Programs This Week | 35% off | Ended | Black Friday | [View Deal](https://propfirmdiscount.com/deals/instant-funding/instant-funding-black-friday-35-off-three-programs/) |
 | 2026-11-23 | Instant Funding: 45% Off on Pro and Lite | 45% off | Ended | Black Friday | [View Deal](https://propfirmdiscount.com/deals/instant-funding/instant-funding-45-off-pro-and-lite/) |
