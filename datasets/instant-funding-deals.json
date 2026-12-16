@@ -1,5 +1,25 @@
 [
   {
+    "deal_id": 13873,
+    "title": "PNPL Activation Entry At 20% Off",
+    "offer_type": "coupon",
+    "discount_value": "20%",
+    "scope": [
+      "Pnpl Step 2 Activation Fees, $5K To $100K, After Purchasing And Passing Step 1"
+    ],
+    "date_published": "2026-12-16",
+    "date_exp": "2026-12-24",
+    "event": "Christmas",
+    "last_verified": "2026-12-16",
+    "post_url": "https://propfirmdiscount.com/deals/instant-funding/instant-funding-20-off-pnpl-step-2-activation/",
+    "prop_firm": "Instant Funding",
+    "prop_firm_slug": "instant-funding",
+    "standing_code": "PFD",
+    "standing_discount": "20%",
+    "activation_link": "https://propfirmdiscount.com/go/instantfunding",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/instant-funding/"
+  },
+  {
     "deal_id": 13855,
     "title": "Micro Routes At 40% Off",
     "offer_type": "coupon",
@@ -23,7 +43,7 @@
     "deal_id": 13835,
     "title": "Double PlusPoints, Festive Offer No. 12",
     "offer_type": "deal",
-    "discount_value": null,
+    "discount_value": "doubles PlusPoints",
     "scope": [
       "All Orders"
     ],
