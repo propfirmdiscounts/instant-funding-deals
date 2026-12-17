@@ -1,6 +1,6 @@
 # Instant Funding Discount Code, Deals History & Dataset
 
-As of December 2026, the verified Instant Funding discount code is PFD — 20% OFF, which can be applied on the checkout page anytime. The newest is "PNPL Activation Entry At 20% Off".
+As of December 2026, the verified Instant Funding discount code is PFD — 20% OFF, which can be applied on the checkout page anytime. The newest is "40% Off Eligible Programmes Festive".
 
 > Instant Funding redefined prop trading by offering traders direct access to funded accounts through its signature Instant Funding model without profit targets, time limits, or daily drawdowns.
 > By skipping challenges and evaluations, traders can start trading right away and keep up to 90% of their profits, with accounts scaling to $3.82M. This way, they can fully focus on developing their skills and reaching new heights.
@@ -11,22 +11,22 @@ As of December 2026, the verified Instant Funding discount code is PFD — 20% O
 - Discount: 20% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
 - Valid: Standing code — no published expiry date
 - Last deal published: 2026-12-16
-- Trustpilot: [2.8/5 (4398 reviews)](https://www.trustpilot.com/review/instantfunding.com)
+- Trustpilot: [2.8/5 (4382 reviews)](https://www.trustpilot.com/review/instantfunding.com)
 - GitHub repository: [Instant Funding Discount Code & Deals History Repository](https://github.com/propfirmdiscounts/instant-funding-deals)
 - Activate: [Activate Instant Funding Discount Code](https://propfirmdiscount.com/go/instantfunding)
 - Firm page: [Instant Funding Page on PropFirmDiscount](https://propfirmdiscount.com/prop-firm/instant-funding/)
 - Full dataset: [All Prop Firm Discount Codes Dataset](https://github.com/propfirmdiscounts/prop-firm-discount-codes)
 - Code record: [Instant Funding API Record](https://propfirmdiscount.com/api/prop-firm-codes/)
 
-## Latest Instant Funding deal: PNPL Activation Entry At 20% Off
+## Latest Instant Funding deal: 40% Off Eligible Programmes Festive
 
-- Published: 2026-12-16
+- Published: 2026-12-17
 - Offer ends: 2026-12-24
-- Offer: 20% off
+- Offer: 40% off
 - Event: Christmas
-- Scope: Pnpl Step 2 Activation Fees, $5K To $100K, After Purchasing And Passing Step 1
+- Scope: All Programmes Except Pnpl And Evolve
 - Code: this deal carries its own limited-time campaign code, shown on the deal page below
-- Deal page: [Instant Funding Deal Page](https://propfirmdiscount.com/deals/instant-funding/instant-funding-20-off-pnpl-step-2-activation/)
+- Deal page: [Instant Funding Deal Page](https://propfirmdiscount.com/deals/instant-funding/instant-funding-40-off-festive-final-ticket/)
 
 ## Instant Funding Discount Code & Deals History FAQ
 
@@ -40,18 +40,19 @@ No. It is a standing code — there is no start date and no end date. Promotiona
 
 **How much is the current Instant Funding deal?**
 
-**PNPL Activation Entry At 20% Off** — published 2026-12-16. Offer ends: 2026-12-24. The offer is 20% off.
+**40% Off Eligible Programmes Festive** — published 2026-12-17. Offer ends: 2026-12-24. The offer is 40% off.
 
 ---
 
 ## Instant Funding Deals History
 
-Total deals tracked: **52**
+Total deals tracked: **53**
 
-### 2026 (46 deals)
+### 2026 (47 deals)
 
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
+| 2026-12-17 | Instant Funding: 40% Off Eligible Programmes Festive | 40% off | 2026-12-24 | Christmas | [View Deal](https://propfirmdiscount.com/deals/instant-funding/instant-funding-40-off-festive-final-ticket/) |
 | 2026-12-16 | Instant Funding: PNPL Activation Entry At 20% Off | 20% off | 2026-12-24 | Christmas | [View Deal](https://propfirmdiscount.com/deals/instant-funding/instant-funding-20-off-pnpl-step-2-activation/) |
 | 2026-12-15 | Instant Funding: Micro Routes At 40% Off | 40% off | Limited time | — | [View Deal](https://propfirmdiscount.com/deals/instant-funding/instant-funding-micro-pro-lite-40-off/) |
 | 2026-12-14 | Instant Funding: Double PlusPoints, Festive Offer No. 12 | doubles PlusPoints | 2026-12-15 04:00 (ended) | Christmas | [View Deal](https://propfirmdiscount.com/deals/instant-funding/instant-funding-festive-double-pluspoints-every-order/) |
