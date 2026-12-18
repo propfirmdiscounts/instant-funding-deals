@@ -2,8 +2,7 @@
 
 As of December 2026, the verified Instant Funding discount code is PFD — 20% OFF, which can be applied on the checkout page anytime. The newest is "40% Off Eligible Programmes Festive".
 
-> Instant Funding redefined prop trading by offering traders direct access to funded accounts through its signature Instant Funding model without profit targets, time limits, or daily drawdowns.
-> By skipping challenges and evaluations, traders can start trading right away and keep up to 90% of their profits, with accounts scaling to $3.82M. This way, they can fully focus on developing their skills and reaching new heights.
+> Instant accounts are only part of the story at Instant Funding, so this profile maps the full range: company information, contact details and trader reviews, plus regular fees by account type and size. Instant Funding Lite and Pro, IF Micro Lite and Pro, One-Phase Lite and Pro, Evolve and Activation routes serve Forex/CFD traders, each with target, drawdown and payout rules. Current deals and discount codes are listed on the separate Instant Funding deals page.
 >
 > — Instant Funding, in its own description on [its Trustpilot profile](https://www.trustpilot.com/review/instantfunding.com)
 
