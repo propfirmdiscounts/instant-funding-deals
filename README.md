@@ -53,8 +53,8 @@ Total deals tracked: **54**
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
 | 2026-12-21 | Instant Funding: Christmas Evolve Entry 20% Off | 20% off | Limited time | Christmas | [View Deal](https://propfirmdiscount.com/deals/instant-funding/instant-funding-evolve-20-off-christmas/) |
-| 2026-12-17 | Instant Funding: 40% Off Eligible Programmes Festive | 40% off | 2026-12-24 | Christmas | [View Deal](https://propfirmdiscount.com/deals/instant-funding/instant-funding-40-off-festive-final-ticket/) |
-| 2026-12-16 | Instant Funding: PNPL Activation Entry At 20% Off | 20% off | 2026-12-24 | Christmas | [View Deal](https://propfirmdiscount.com/deals/instant-funding/instant-funding-20-off-pnpl-step-2-activation/) |
+| 2026-12-17 | Instant Funding: 40% Off Eligible Programmes Festive | 40% off | 2026-12-24 (ended) | Christmas | [View Deal](https://propfirmdiscount.com/deals/instant-funding/instant-funding-40-off-festive-final-ticket/) |
+| 2026-12-16 | Instant Funding: PNPL Activation Entry At 20% Off | 20% off | 2026-12-24 (ended) | Christmas | [View Deal](https://propfirmdiscount.com/deals/instant-funding/instant-funding-20-off-pnpl-step-2-activation/) |
 | 2026-12-15 | Instant Funding: Micro Routes At 40% Off | 40% off | Ended | — | [View Deal](https://propfirmdiscount.com/deals/instant-funding/instant-funding-micro-pro-lite-40-off/) |
 | 2026-12-14 | Instant Funding: Double PlusPoints, Festive Offer No. 12 | doubles PlusPoints | 2026-12-15 04:00 (ended) | Christmas | [View Deal](https://propfirmdiscount.com/deals/instant-funding/instant-funding-festive-double-pluspoints-every-order/) |
 | 2026-12-12 | Instant Funding: Festive Offer No. 10 | 35% off | 2026-12-13 (ended) | Christmas | [View Deal](https://propfirmdiscount.com/deals/instant-funding/instant-funding-35-off-one-phase-pro-festive/) |
