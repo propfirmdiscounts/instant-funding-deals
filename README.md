@@ -21,7 +21,7 @@ As of December 2026, the verified Instant Funding discount code is PFD — 20% O
 ## Latest Instant Funding deal: Christmas Evolve Entry 20% Off
 
 - Published: 2026-12-21
-- Offer ends: Limited time
+- Offer ends: Ended
 - Offer: 20% off
 - Event: Christmas
 - Scope: Evolve $10K, $25K, $50K, Christmas
@@ -40,7 +40,7 @@ No. It is a standing code — there is no start date and no end date. Promotiona
 
 **How much is the current Instant Funding deal?**
 
-**Christmas Evolve Entry 20% Off** — published 2026-12-21. Offer ends: Limited time. The offer is 20% off.
+**Christmas Evolve Entry 20% Off** — published 2026-12-21. Offer ends: Ended. The offer is 20% off.
 
 ---
 
@@ -52,7 +52,7 @@ Total deals tracked: **54**
 
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
-| 2026-12-21 | Instant Funding: Christmas Evolve Entry 20% Off | 20% off | Limited time | Christmas | [View Deal](https://propfirmdiscount.com/deals/instant-funding/instant-funding-evolve-20-off-christmas/) |
+| 2026-12-21 | Instant Funding: Christmas Evolve Entry 20% Off | 20% off | Ended | Christmas | [View Deal](https://propfirmdiscount.com/deals/instant-funding/instant-funding-evolve-20-off-christmas/) |
 | 2026-12-17 | Instant Funding: 40% Off Eligible Programmes Festive | 40% off | 2026-12-24 (ended) | Christmas | [View Deal](https://propfirmdiscount.com/deals/instant-funding/instant-funding-40-off-festive-final-ticket/) |
 | 2026-12-16 | Instant Funding: PNPL Activation Entry At 20% Off | 20% off | 2026-12-24 (ended) | Christmas | [View Deal](https://propfirmdiscount.com/deals/instant-funding/instant-funding-20-off-pnpl-step-2-activation/) |
 | 2026-12-15 | Instant Funding: Micro Routes At 40% Off | 40% off | Ended | — | [View Deal](https://propfirmdiscount.com/deals/instant-funding/instant-funding-micro-pro-lite-40-off/) |
